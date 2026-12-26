@@ -1,0 +1,26 @@
+{
+  "name": "DPC Chain Testnet",
+  "chainId": 27270,
+  "chainIdHex": "0x6a86",
+  "rpc": [
+    "https://testnet-rpc.dpc-chain.com"
+  ],
+  "nativeCurrency": {
+    "name": "DPC",
+    "symbol": "DPC",
+    "decimals": 18
+  },
+  "faucet": "https://dpc-chain.com/testnet",
+  "status": "active",
+  "client": "Hyperledger Besu",
+  "consensus": "QBFT",
+  "blockTimeSeconds": 5,
+  "contracts": {
+    "WDPC": "0x3C9d3ce8530FCe6f31f38Cd3f0acfB77F80C1D07",
+    "Factory": "0x265066da3c4aDB7AC8D6C0D9025Fe8344b77F0F2",
+    "Router": "0xC188135F7c105095a1c0Ad3BCbd9899D9aa43040",
+    "PairWDPC_tUSDC": "0x453D99e3887639F1Ede7cE9D2FEC1787206d999e",
+    "TestUSDC": "0x23669dd0b7184eEF906E81bF63A4857977482f01",
+    "Multicall3": "0x0ECF32a7FA848BeA9988f9210131D42b8651851B"
+  }
+}

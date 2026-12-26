@@ -1,0 +1,15 @@
+{
+  "name": "DPC Chain",
+  "chainId": 27272,
+  "chainIdHex": "0x6a88",
+  "rpc": [],
+  "nativeCurrency": {
+    "name": "DPC",
+    "symbol": "DPC",
+    "decimals": 18
+  },
+  "status": "planned",
+  "client": "Hyperledger Besu",
+  "consensus": "QBFT",
+  "blockTimeSeconds": 5
+}
