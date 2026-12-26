@@ -2,7 +2,7 @@
 
 **DPC Chain** is an EVM-compatible blockchain built on Hyperledger Besu with QBFT consensus. **DPC (Digital Public Coin)** is its native coin.
 
-Website: https://dpc-chain.com · Testnet: https://dpc-chain.com/testnet · Telegram: https://t.me/DPCChain
+Website: https://dpc-chain.com · Testnet: https://dpc-chain.com/testnet · Explorer: https://dpc-chain.com/explorer · Telegram: https://t.me/DPCChain
 
 > **Status:** The public **testnet is live**. The mainnet is in preparation – there is no public mainnet RPC yet. The contracts in this repository have **not been audited** yet.
 
@@ -14,6 +14,7 @@ Website: https://dpc-chain.com · Testnet: https://dpc-chain.com/testnet · Tele
 | Chain ID | **27270** (`0x6a86`) | **27272** (`0x6a88`) |
 | RPC | `https://testnet-rpc.dpc-chain.com` | not yet public |
 | Currency | DPC (18 decimals) | DPC (18 decimals) |
+| Explorer | https://dpc-chain.com/explorer | – |
 | Status | live | planned |
 | Client / consensus | Hyperledger Besu · QBFT · ~5 s blocks | Hyperledger Besu · QBFT |
 
@@ -23,7 +24,8 @@ Machine-readable: [`networks/testnet.json`](networks/testnet.json), [`networks/m
 
 1. Open https://dpc-chain.com/testnet and click **Add to MetaMask** (or add the network manually with the values above).
 2. Get free test coins from the **faucet** (1,000 test DPC + 100 tUSDC per address per day).
-3. In Telegram you can also use `/testnet` and `/faucet 0x…` in the DPC Chain chat.
+3. Swap test DPC ⇄ tUSDC directly on the testnet page and follow every transaction in the [DPC Explorer](https://dpc-chain.com/explorer).
+4. In Telegram you can also use `/testnet` and `/faucet 0x…` in the DPC Chain chat.
 
 Test coins have **no value** and cannot be exchanged for real money. The testnet may be reset at any time. Details: [`docs/testnet.md`](docs/testnet.md)
 
@@ -60,7 +62,7 @@ npx hardhat test
 
 ABIs: [`deployments/testnet/abi`](deployments/testnet/abi).
 
-`WDPC`, `DPCRouter`, `TestUSDC` and `Multicall3` on the testnet match the source code in this repository. The testnet factory and pair were deployed from an **earlier version of `DPCPair`**; the pair contract has since received accounting and fee fixes. The testnet DEX will be redeployed with the current code.
+The deployed bytecode of all testnet contracts (including the pair code inside the factory) matches the source code in this repository when compiled with Solidity 0.8.28, optimizer 200 runs, `viaIR`, EVM version `cancun` – only the metadata hash differs.
 
 ## Security
 

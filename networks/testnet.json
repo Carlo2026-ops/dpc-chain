@@ -22,5 +22,6 @@
     "PairWDPC_tUSDC": "0x453D99e3887639F1Ede7cE9D2FEC1787206d999e",
     "TestUSDC": "0x23669dd0b7184eEF906E81bF63A4857977482f01",
     "Multicall3": "0x0ECF32a7FA848BeA9988f9210131D42b8651851B"
-  }
+  },
+  "explorer": "https://dpc-chain.com/explorer"
 }
